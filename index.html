@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>НЕ НАЖИМАЙ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="stat"><span class="label">Токсичные монеты</span><b id="coins">0</b></div>
+      <div class="stat"><span class="label">Нажатий</span><b id="taps">0</b></div>
+    </header>
+
+    <main class="stage" id="stage">
+      <div id="messageBox" class="message-box">Пожалуйста, не нажимай меня...</div>
+      
+      <button id="mainBtn" class="main-btn skin-default">НЕ НАЖИМАТЬ</button>
+      
+      <div id="floatLayer" class="float-layer"></div>
+    </main>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="shop">Магазин</button>
+      <button class="tab" data-tab="ach">Ачивки</button>
+    </nav>
+
+    <section id="tab-shop" class="panel active">
+      <h2>Скины кнопки</h2>
+      <div id="shopGrid" class="grid"></div>
+      <h2 style="margin-top: 15px;">Апгрейды (Антистресс)</h2>
+      <div id="upgradeGrid" class="grid"></div>
+    </section>
+
+    <section id="tab-ach" class="panel">
+      <h2>Достижения</h2>
+      <div id="achGrid" class="grid"></div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="game.js"></script>
+</body>
+</html>
